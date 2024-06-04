@@ -16,5 +16,4 @@ Blank - Blank lines of code
 
 Multi - Multi-lines of code
 
-Cyclomatic complexity level - max 4
-U granicama složenosti.
+Cyclomatic complexity level - max 4 (U granicama složenosti)
