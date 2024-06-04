@@ -23,11 +23,11 @@ It is still not decided completely what model we are going to choose. Online or 
 
    In case of the Online model we will either use "ML Kit" by Google and their API (Google Cloud Healthcare Natural Language Processing (NLP)) which comes with some instruments for an easy installation or a Hugging Face model "Med42", a model specifically trained for a task like this application needs. In the latter case the creation of an additional API would be needed. 
 
-##Microcontroller
+## Microcontroller
 
    For a prototype we decided to create a simple step counter with a usage of an accelerometer. As a base we decided to use "Raspberry Pi Pico" microcontroller which can connect to Wi-Fi and Bluetooth devices. 
 
-##UI
+## UI
 
    For this project we decided to use MVVM architectural patter (Model - View - ViewModel) because we think that this would make the most sense for this project. 
 
