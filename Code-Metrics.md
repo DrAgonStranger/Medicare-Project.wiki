@@ -7,9 +7,13 @@ Results with the usage of Radarn tool:
 
 
 LOC - Lines of Code
+
 LLOC - Logical Lines of Code
+
 SLOC - Source Lines of Code
+
 Blank - Blank lines of code
+
 Multi - Multi-lines of code
 
 Cyclomatic complexity level - max 4
