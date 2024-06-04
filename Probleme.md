@@ -1,0 +1,1 @@
+Dominik Bedeković nije u mogućnosti pomagati u projektu što znaći da je jedini čovijek koji je nešto razumijevao u razradi anrdoid aplikacije nestao iz tima. Moral na dnu. Nitko od nas ne zna tamo raditi i svi smo prezeuzeti sa ostalim projektima. Trebat će netko pokušati naći vrijeme da pomogne Kristini.
